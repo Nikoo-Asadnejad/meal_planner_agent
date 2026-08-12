@@ -1,0 +1,272 @@
+[
+  {
+    "name": "Scrambled Eggs with Fresh Herbs",
+    "description": "Fluffy scrambled eggs with butter and a mix of fresh herbs for a simple, savory breakfast.",
+    "ingredients": ["eggs", "butter", "basil", "thyme", "salt", "black pepper", "cream"],
+    "meal_types": ["breakfast"],
+    "criteria": ["quick", "easy", "savory", "creamy", "vegetarian"],
+    "cuisine": "American",
+    "instructions": ["Crack 4 eggs into a bowl, add 2 tablespoons of cream, and whisk until smooth.", "Melt 1 tablespoon of butter in a non-stick pan over medium-low heat.", "Pour in the egg mixture and gently stir with a spatula, forming soft curds.", "When eggs are nearly set but still slightly runny, remove from heat.", "Fold in chopped fresh basil and thyme, season with salt and pepper, and serve immediately."]
+  },
+  {
+    "name": "Avocado Toast with Lemon",
+    "description": "Crispy toasted bread topped with mashed avocado, lemon juice, and a sprinkle of red pepper flakes.",
+    "ingredients": ["bread", "avocado", "lemon", "olive oil", "red pepper flakes", "salt"],
+    "meal_types": ["breakfast"],
+    "criteria": ["quick", "healthy", "vegan", "light", "easy"],
+    "cuisine": "American",
+    "instructions": ["Toast 2 slices of bread until golden and crispy.", "Halve an avocado, remove the pit, and mash the flesh with a fork.", "Stir in 1 tablespoon of lemon juice, a drizzle of olive oil, and salt to taste.", "Spread the avocado mixture generously over each toast.", "Garnish with red pepper flakes and serve."]
+  },
+  {
+    "name": "Banana Peanut Butter Smoothie",
+    "description": "A creamy, protein-packed smoothie with banana, peanut butter, and milk.",
+    "ingredients": ["banana", "peanut butter", "milk", "honey", "ice"],
+    "meal_types": ["breakfast"],
+    "criteria": ["quick", "sweet", "cold", "high-protein", "easy"],
+    "cuisine": "American",
+    "instructions": ["Peel and slice 1 ripe banana.", "Add banana, 2 tablespoons of peanut butter, 1 cup of milk, and 1 tablespoon of honey to a blender.", "Add a handful of ice cubes.", "Blend on high until smooth and creamy.", "Pour into a glass and serve immediately."]
+  },
+  {
+    "name": "Greek Yogurt Parfait",
+    "description": "Layers of creamy Greek yogurt, granola, and mixed berries for a refreshing breakfast.",
+    "ingredients": ["Greek yogurt", "granola", "blueberries", "strawberries", "honey"],
+    "meal_types": ["breakfast"],
+    "criteria": ["quick", "healthy", "sweet", "light", "easy", "cold"],
+    "cuisine": "American",
+    "instructions": ["Spoon a layer of Greek yogurt into the bottom of a glass or bowl.", "Add a layer of granola on top of the yogurt.", "Add a layer of mixed blueberries and sliced strawberries.", "Repeat the layers until the glass is full.", "Drizzle with honey and serve."]
+  },
+  {
+    "name": "Mushroom and Cheese Omelette",
+    "description": "A folded omelette filled with sauteed mushrooms and melted cheese.",
+    "ingredients": ["eggs", "mushrooms", "cheese", "butter", "garlic", "salt", "black pepper"],
+    "meal_types": ["breakfast"],
+    "criteria": ["quick", "easy", "savory", "vegetarian", "creamy"],
+    "cuisine": "French",
+    "instructions": ["Whisk 3 eggs with a pinch of salt and pepper.", "Slice mushrooms and mince 1 clove of garlic.", "Melt 1 tablespoon of butter in a pan over medium heat, saute mushrooms and garlic until soft.", "Pour in the beaten eggs and cook without stirring until the edges set.", "Sprinkle shredded cheese on one half, fold the omelette over, and slide onto a plate."]
+  },
+  {
+    "name": "Classic Buttermilk Pancakes",
+    "description": "Fluffy, golden pancakes served with butter and maple syrup.",
+    "ingredients": ["flour", "buttermilk", "eggs", "butter", "sugar", "baking powder", "salt", "maple syrup"],
+    "meal_types": ["breakfast"],
+    "criteria": ["sweet", "easy", "warm", "vegetarian", "comfort food"],
+    "cuisine": "American",
+    "instructions": ["Whisk together 1 cup flour, 2 tablespoons sugar, 1 teaspoon baking powder, and a pinch of salt.", "In a separate bowl, beat 1 egg, then mix in 1 cup buttermilk and 2 tablespoons melted butter.", "Combine wet and dry ingredients, stirring until just blended (some lumps are fine).", "Heat a buttered griddle over medium heat and pour 1/4 cup batter per pancake.", "Cook until bubbles form on the surface, flip, and cook until golden. Serve with butter and maple syrup."]
+  },
+  {
+    "name": "Overnight Oats with Berries",
+    "description": "No-cook oats soaked overnight in milk and topped with fresh berries.",
+    "ingredients": ["rolled oats", "milk", "chia seeds", "honey", "blueberries", "raspberries"],
+    "meal_types": ["breakfast"],
+    "criteria": ["easy", "healthy", "sweet", "cold", "light"],
+    "cuisine": "American",
+    "instructions": ["Combine 1/2 cup rolled oats, 1/2 cup milk, 1 tablespoon chia seeds, and 1 tablespoon honey in a jar.", "Stir well, cover, and refrigerate overnight (at least 6 hours).", "In the morning, stir the oats and add a splash of milk if too thick.", "Top with fresh blueberries and raspberries.", "Enjoy cold straight from the jar."]
+  },
+  {
+    "name": "Breakfast Burrito with Eggs and Cheese",
+    "description": "A warm flour tortilla stuffed with scrambled eggs, cheese, and salsa.",
+    "ingredients": ["flour tortillas", "eggs", "cheese", "butter", "salsa", "black beans", "salt", "pepper"],
+    "meal_types": ["breakfast"],
+    "criteria": ["hearty", "savory", "warm", "easy", "vegetarian"],
+    "cuisine": "Mexican",
+    "instructions": ["Scramble 3 eggs with salt and pepper in butter over medium heat.", "Warm a flour tortilla in a dry skillet.", "Lay the tortilla flat and add scrambled eggs, shredded cheese, warmed black beans, and salsa.", "Fold in the sides and roll up tightly into a burrito.", "Serve immediately while warm."]
+  },
+  {
+    "name": "Grilled Chicken Caesar Salad",
+    "description": "Crisp romaine lettuce with grilled chicken, parmesan, croutons, and Caesar dressing.",
+    "ingredients": ["chicken breast", "romaine lettuce", "parmesan cheese", "croutons", "Caesar dressing", "lemon", "olive oil", "garlic"],
+    "meal_types": ["lunch"],
+    "criteria": ["healthy", "light", "high-protein", "savory"],
+    "cuisine": "American",
+    "instructions": ["Season chicken breast with olive oil, salt, pepper, and minced garlic.", "Grill chicken over medium-high heat for 6-7 minutes per side until cooked through.", "Let the chicken rest for 5 minutes, then slice.", "Toss chopped romaine lettuce with Caesar dressing and a squeeze of lemon.", "Top with sliced chicken, shaved parmesan, and croutons."]
+  },
+  {
+    "name": "Tomato Basil Soup",
+    "description": "A rich, velvety tomato soup infused with fresh basil and a touch of cream.",
+    "ingredients": ["tomatoes", "onions", "garlic", "basil", "cream", "olive oil", "salt", "black pepper"],
+    "meal_types": ["lunch"],
+    "criteria": ["warm", "comfort food", "vegetarian", "creamy", "healthy", "one-pot"],
+    "cuisine": "Italian",
+    "instructions": ["Dice onions and mince 3 cloves of garlic.", "Saute onions and garlic in olive oil until softened.", "Add chopped tomatoes, salt, and pepper, then simmer for 20 minutes.", "Blend the soup until smooth using an immersion blender.", "Stir in 1/4 cup cream and fresh basil leaves, then serve."]
+  },
+  {
+    "name": "Chicken Caesar Wrap",
+    "description": "Grilled chicken, crisp romaine, and Caesar dressing wrapped in a flour tortilla.",
+    "ingredients": ["chicken breast", "flour tortillas", "romaine lettuce", "parmesan cheese", "Caesar dressing", "lemon", "olive oil"],
+    "meal_types": ["lunch"],
+    "criteria": ["quick", "easy", "high-protein", "savory", "light"],
+    "cuisine": "American",
+    "instructions": ["Season and grill chicken breast, then slice into strips.", "Warm a flour tortilla in a dry skillet.", "Lay tortilla flat and layer with romaine lettuce, chicken strips, and parmesan shavings.", "Drizzle with Caesar dressing and a squeeze of lemon.", "Fold in the sides and roll up tightly. Slice diagonally and serve."]
+  },
+  {
+    "name": "Hearty Lentil Soup",
+    "description": "A nourishing soup with red lentils, carrots, onions, and warming spices.",
+    "ingredients": ["red lentils", "carrots", "onions", "garlic", "cumin", "olive oil", "lemon", "salt"],
+    "meal_types": ["lunch"],
+    "criteria": ["healthy", "vegan", "warm", "hearty", "one-pot", "easy"],
+    "cuisine": "Middle Eastern",
+    "instructions": ["Dice onions and carrots, mince garlic.", "Heat olive oil in a large pot, saute onions, carrots, and garlic until soft.", "Add rinsed red lentils, cumin, salt, and 4 cups of water. Bring to a boil.", "Reduce heat and simmer for 25 minutes until lentils are tender.", "Stir in lemon juice, adjust seasoning, and serve."]
+  },
+  {
+    "name": "Shrimp Tacos with Cilantro Lime Slaw",
+    "description": "Spiced grilled shrimp in warm tortillas with a crisp, tangy cilantro-lime slaw.",
+    "ingredients": ["shrimp", "corn tortillas", "cabbage", "cilantro", "lime", "onions", "garlic", "olive oil", "sour cream"],
+    "meal_types": ["lunch"],
+    "criteria": ["quick", "spicy", "light", "savory", "easy"],
+    "cuisine": "Mexican",
+    "instructions": ["Toss shrimp with minced garlic, olive oil, salt, and chili powder.", "Grill or saute shrimp for 2-3 minutes per side until pink.", "Shred cabbage and toss with chopped cilantro, lime juice, and a pinch of salt.", "Warm corn tortillas on a dry skillet.", "Fill tortillas with shrimp and slaw, top with sour cream, and serve with lime wedges."]
+  },
+  {
+    "name": "Mediterranean Quinoa Bowl with Olives",
+    "description": "A vibrant bowl of quinoa loaded with olives, cucumbers, tomatoes, and feta cheese.",
+    "ingredients": ["quinoa", "olives", "cucumbers", "tomatoes", "red onions", "feta cheese", "olive oil", "lemon", "oregano"],
+    "meal_types": ["lunch"],
+    "criteria": ["healthy", "vegetarian", "light", "cold", "easy"],
+    "cuisine": "Mediterranean",
+    "instructions": ["Cook 1 cup quinoa according to package directions and let cool.", "Dice cucumbers, tomatoes, and red onion. Slice olives.", "Combine quinoa with the vegetables, olives, and crumbled feta cheese.", "Dress with olive oil, lemon juice, dried oregano, salt, and pepper.", "Toss gently and serve at room temperature or chilled."]
+  },
+  {
+    "name": "Peanut Butter Noodle Salad",
+    "description": "Cold rice noodles tossed in a spicy peanut butter dressing with vegetables.",
+    "ingredients": ["rice noodles", "peanut butter", "soy sauce", "lime", "garlic", "carrots", "bell peppers", "cilantro", "peanuts"],
+    "meal_types": ["lunch"],
+    "criteria": ["easy", "cold", "savory", "spicy", "vegan"],
+    "cuisine": "Thai",
+    "instructions": ["Cook rice noodles according to package directions, rinse with cold water, and drain.", "Whisk together peanut butter, soy sauce, lime juice, minced garlic, and a splash of warm water.", "Julienne carrots and slice bell peppers into thin strips.", "Toss noodles with the peanut sauce, vegetables, and chopped cilantro.", "Garnish with crushed peanuts and serve cold."]
+  },
+  {
+    "name": "Caprese Panini",
+    "description": "A warm, pressed sandwich with fresh mozzarella, tomatoes, and basil on crusty bread.",
+    "ingredients": ["bread", "mozzarella cheese", "tomatoes", "fresh basil", "olive oil", "balsamic vinegar", "garlic"],
+    "meal_types": ["lunch"],
+    "criteria": ["quick", "easy", "vegetarian", "warm", "savory"],
+    "cuisine": "Italian",
+    "instructions": ["Slice bread and rub one side of each slice with a cut garlic clove.", "Layer sliced mozzarella, tomato slices, and fresh basil leaves on the bread.", "Drizzle with olive oil and balsamic vinegar.", "Press in a panini maker or a hot skillet with a weight on top until golden and cheese melts.", "Slice diagonally and serve warm."]
+  },
+  {
+    "name": "Chicken and Vegetable Stir Fry",
+    "description": "Tender chicken pieces stir-fried with colorful vegetables in a savory soy-ginger sauce.",
+    "ingredients": ["chicken breast", "bell peppers", "broccoli", "garlic", "ginger", "soy sauce", "olive oil", "rice", "onions"],
+    "meal_types": ["dinner"],
+    "criteria": ["quick", "healthy", "high-protein", "savory", "easy", "one-pot"],
+    "cuisine": "Chinese",
+    "instructions": ["Cook rice according to package directions.", "Slice chicken breast into thin strips, season with salt and a splash of soy sauce.", "Heat olive oil in a wok over high heat, stir-fry chicken until golden, then set aside.", "Stir-fry sliced bell peppers, broccoli florets, and onions for 3-4 minutes.", "Add garlic, ginger, and soy sauce, return chicken to the wok, toss together, and serve over rice."]
+  },
+  {
+    "name": "Beef Stroganoff",
+    "description": "Tender beef strips in a rich, creamy mushroom and sour cream sauce over egg noodles.",
+    "ingredients": ["beef sirloin", "mushrooms", "onions", "garlic", "sour cream", "beef broth", "butter", "egg noodles", "thyme"],
+    "meal_types": ["dinner"],
+    "criteria": ["creamy", "hearty", "comfort food", "warm", "savory"],
+    "cuisine": "Russian",
+    "instructions": ["Cook egg noodles according to package directions and set aside.", "Slice beef sirloin into thin strips and season with salt and pepper.", "Sear beef in butter over high heat until browned, then remove from the pan.", "Saute sliced mushrooms, diced onions, and garlic in the same pan until softened.", "Pour in beef broth and thyme, simmer for 5 minutes, then stir in sour cream and return the beef. Serve over noodles."]
+  },
+  {
+    "name": "Grilled Salmon with Lemon Herbs",
+    "description": "Pan-seared salmon fillet with a bright lemon, rosemary, and thyme butter sauce.",
+    "ingredients": ["salmon fillet", "lemon", "butter", "rosemary", "thyme", "garlic", "olive oil", "asparagus", "salt", "black pepper"],
+    "meal_types": ["dinner"],
+    "criteria": ["healthy", "high-protein", "savory", "quick", "grilled"],
+    "cuisine": "American",
+    "instructions": ["Season salmon fillet with salt, pepper, and a drizzle of olive oil.", "Sear salmon skin-side down in a hot pan for 4 minutes, flip, and cook 3 more minutes.", "In a small saucepan, melt butter with minced garlic, lemon zest, rosemary, and thyme.", "Trim asparagus and roast in the oven at 400 degrees for 12 minutes.", "Plate the salmon and asparagus, spoon the herb butter over the top, and serve with lemon wedges."]
+  },
+  {
+    "name": "Mushroom Risotto",
+    "description": "Creamy Arborio rice slowly cooked with a medley of mushrooms, parmesan, and white wine.",
+    "ingredients": ["Arborio rice", "mushrooms", "onions", "garlic", "white wine", "parmesan cheese", "butter", "vegetable broth", "thyme", "olive oil"],
+    "meal_types": ["dinner"],
+    "criteria": ["creamy", "vegetarian", "comfort food", "warm", "hearty", "savory"],
+    "cuisine": "Italian",
+    "instructions": ["Heat vegetable broth in a saucepan and keep warm on low heat.", "Saute diced onions and garlic in olive oil, then add sliced mushrooms and thyme.", "Add Arborio rice and stir to coat, cooking for 1-2 minutes.", "Pour in white wine and stir until absorbed. Add warm broth one ladle at a time, stirring frequently.", "When rice is al dente and creamy, stir in butter and parmesan. Season and serve immediately."]
+  },
+  {
+    "name": "Chicken Parmesan",
+    "description": "Breaded chicken breast topped with marinara sauce and melted mozzarella, served over pasta.",
+    "ingredients": ["chicken breast", "bread crumbs", "mozzarella cheese", "parmesan cheese", "marinara sauce", "eggs", "garlic", "basil", "spaghetti", "olive oil"],
+    "meal_types": ["dinner"],
+    "criteria": ["baked", "hearty", "comfort food", "savory", "warm"],
+    "cuisine": "Italian",
+    "instructions": ["Pound chicken breasts to even thickness. Season with salt and pepper.", "Dip chicken in beaten eggs, then coat with bread crumbs mixed with parmesan.", "Pan-fry in olive oil until golden on both sides, about 3 minutes per side.", "Transfer to a baking sheet, top with marinara sauce and mozzarella, and bake at 375 degrees for 15 minutes.", "Cook spaghetti, serve with chicken, and garnish with fresh basil."]
+  },
+  {
+    "name": "Spaghetti Bolognese",
+    "description": "Classic slow-simmered meat sauce with ground beef, tomatoes, and aromatic herbs over spaghetti.",
+    "ingredients": ["spaghetti", "ground beef", "tomatoes", "onions", "garlic", "carrots", "celery", "olive oil", "red wine", "basil", "oregano", "parmesan cheese"],
+    "meal_types": ["dinner"],
+    "criteria": ["hearty", "comfort food", "savory", "warm", "one-pot"],
+    "cuisine": "Italian",
+    "instructions": ["Finely dice onions, carrots, and celery.", "Brown ground beef in olive oil, breaking it up as it cooks.", "Add the diced vegetables and garlic, cook until softened.", "Pour in crushed tomatoes and red wine, add basil and oregano, then simmer for 30 minutes.", "Cook spaghetti, toss with the sauce, and serve topped with parmesan cheese."]
+  },
+  {
+    "name": "Shrimp Scampi",
+    "description": "Garlic-butter shrimp over linguine with white wine, lemon, and fresh parsley.",
+    "ingredients": ["shrimp", "linguine", "garlic", "butter", "white wine", "lemon", "red pepper flakes", "parsley", "olive oil"],
+    "meal_types": ["dinner"],
+    "criteria": ["quick", "savory", "spicy", "easy", "warm"],
+    "cuisine": "Italian",
+    "instructions": ["Cook linguine according to package directions, reserving 1/2 cup pasta water.", "Heat olive oil and butter in a large skillet over medium-high heat.", "Add minced garlic and red pepper flakes, cook for 30 seconds until fragrant.", "Add shrimp, cook 2 minutes per side until pink. Pour in white wine and lemon juice.", "Toss in the cooked linguine and pasta water, garnish with parsley, and serve."]
+  },
+  {
+    "name": "Thai Peanut Chicken Curry",
+    "description": "A fragrant curry with chicken, coconut milk, peanut butter, and Thai spices.",
+    "ingredients": ["chicken thighs", "peanut butter", "coconut milk", "onions", "garlic", "ginger", "red curry paste", "fish sauce", "lime", "cilantro", "rice", "peanuts"],
+    "meal_types": ["dinner"],
+    "criteria": ["spicy", "creamy", "savory", "one-pot", "warm", "hearty"],
+    "cuisine": "Thai",
+    "instructions": ["Cook rice according to package directions.", "Dice chicken thighs into bite-sized pieces.", "Saute diced onions, garlic, and ginger in oil, then add red curry paste.", "Pour in coconut milk and peanut butter, stir until smooth, then add chicken and fish sauce.", "Simmer for 15-20 minutes until chicken is cooked through. Serve over rice with lime wedges, cilantro, and crushed peanuts."]
+  },
+  {
+    "name": "Beef Tacos",
+    "description": "Seasoned ground beef in crispy corn tortilla shells with fresh toppings and salsa.",
+    "ingredients": ["ground beef", "corn tortillas", "tomatoes", "onions", "lettuce", "cheddar cheese", "sour cream", "cilantro", "lime", "cumin", "garlic"],
+    "meal_types": ["dinner"],
+    "criteria": ["quick", "easy", "savory", "spicy", "warm"],
+    "cuisine": "Mexican",
+    "instructions": ["Brown ground beef in a skillet, breaking it apart as it cooks.", "Add minced garlic, cumin, salt, and pepper. Cook until beef is no longer pink.", "Warm corn tortillas in a dry skillet or directly over a gas flame.", "Dice tomatoes, shred lettuce, and chop onions and cilantro.", "Fill tortillas with seasoned beef and top with lettuce, tomatoes, onions, cheese, sour cream, cilantro, and a squeeze of lime."]
+  },
+  {
+    "name": "Olive-Crusted Rack of Lamb",
+    "description": "Tender rack of lamb with a savory crust of chopped olives, herbs, and breadcrumbs.",
+    "ingredients": ["rack of lamb", "olives", "bread crumbs", "garlic", "rosemary", "thyme", "Dijon mustard", "olive oil", "salt", "black pepper"],
+    "meal_types": ["dinner"],
+    "criteria": ["grilled", "savory", "hearty", "warm", "high-protein"],
+    "cuisine": "Mediterranean",
+    "instructions": ["Preheat oven to 400 degrees.", "Season rack of lamb with salt and pepper, then sear in a hot skillet with olive oil until browned on all sides.", "Mix chopped olives, bread crumbs, minced garlic, rosemary, and thyme in a bowl.", "Brush the lamb with Dijon mustard, press the olive-herb crust onto the meat.", "Roast for 20-25 minutes until internal temperature reaches 130 degrees. Rest for 10 minutes before slicing."]
+  },
+  {
+    "name": "Blueberry Muffins",
+    "description": "Moist, tender muffins bursting with fresh blueberries and a hint of vanilla.",
+    "ingredients": ["flour", "blueberries", "sugar", "butter", "eggs", "milk", "baking powder", "vanilla extract", "salt"],
+    "meal_types": ["pastry"],
+    "criteria": ["sweet", "baked", "easy", "vegetarian"],
+    "cuisine": "American",
+    "instructions": ["Preheat oven to 375 degrees and line a muffin tin with paper liners.", "Whisk together flour, sugar, baking powder, and salt.", "In a separate bowl, beat butter, eggs, milk, and vanilla extract.", "Fold the wet ingredients into the dry ingredients, then gently fold in blueberries.", "Divide batter among muffin cups and bake for 20-25 minutes until a toothpick comes out clean."]
+  },
+  {
+    "name": "Butter Croissants",
+    "description": "Flaky, golden French croissants made with layers of buttery laminated dough.",
+    "ingredients": ["flour", "butter", "sugar", "yeast", "milk", "eggs", "salt"],
+    "meal_types": ["pastry"],
+    "criteria": ["baked", "savory", "vegetarian", "comfort food"],
+    "cuisine": "French",
+    "instructions": ["Warm milk slightly, dissolve yeast and a pinch of sugar in it, and let stand for 10 minutes.", "Combine flour and salt, then mix in the yeast mixture and eggs to form a dough.", "Enclose a block of cold butter in the dough and perform 3 folds, chilling for 30 minutes between each.", "Roll out the dough and cut into triangles, then roll up from the base to form crescents.", "Let croissants proof for 2 hours, brush with egg wash, and bake at 400 degrees for 15-18 minutes until golden."]
+  },
+  {
+    "name": "Lemon Rosemary Scones",
+    "description": "Tender scones flavored with lemon zest and fresh rosemary, served with clotted cream.",
+    "ingredients": ["flour", "butter", "lemon", "rosemary", "sugar", "baking powder", "cream", "eggs", "salt"],
+    "meal_types": ["pastry"],
+    "criteria": ["baked", "savory", "easy", "vegetarian", "warm"],
+    "cuisine": "British",
+    "instructions": ["Preheat oven to 400 degrees and line a baking sheet with parchment paper.", "Whisk together flour, sugar, baking powder, salt, lemon zest, and chopped rosemary.", "Cut cold butter into the flour mixture until it resembles coarse crumbs.", "Whisk together cream and 1 egg, then fold into the dough until just combined.", "Pat into a round, cut into 8 wedges, brush with egg wash, and bake for 15-18 minutes until golden."]
+  },
+  {
+    "name": "Chocolate Chip Cookies",
+    "description": "Classic chewy cookies loaded with chocolate chips and a pinch of sea salt.",
+    "ingredients": ["flour", "butter", "sugar", "brown sugar", "eggs", "chocolate chips", "vanilla extract", "baking soda", "salt"],
+    "meal_types": ["pastry"],
+    "criteria": ["sweet", "baked", "easy", "vegetarian", "comfort food"],
+    "cuisine": "American",
+    "instructions": ["Preheat oven to 350 degrees and line baking sheets with parchment paper.", "Cream together butter, sugar, and brown sugar until light and fluffy.", "Beat in eggs and vanilla extract.", "In a separate bowl, combine flour, baking soda, and salt, then gradually mix into the wet ingredients.", "Fold in chocolate chips, scoop dough onto sheets, and bake for 10-12 minutes. Sprinkle with sea salt and cool on wire racks."]
+  }
+]
